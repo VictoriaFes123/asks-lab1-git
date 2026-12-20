@@ -1,0 +1,1 @@
+git add prepares the index. git commit records the staged snapshot.
